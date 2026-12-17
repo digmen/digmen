@@ -4,5 +4,5 @@
 <text x="22" y="42" font-size="21" font-weight="700" fill="#1b1d21">VPNForge</text>
 <text x="22" y="72" font-size="15" fill="#5b616b">Бот превращает пустой сервер в VPN</text>
 <text x="22" y="93" font-size="15" fill="#5b616b">со своим ботом-продавцом, всё по SSH.</text>
-<text x="22" y="126" font-size="15" font-weight="600" fill="#c8431a">40 узлов у 28 владельцев</text>
+<text x="22" y="126" font-size="15" font-weight="600" fill="#a236b6">40 узлов у 28 владельцев</text>
 <text x="22" y="153" font-size="12.5" style="font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" fill="#5b616b">TypeScript · grammY · Linux</text></svg>

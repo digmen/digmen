@@ -6,8 +6,8 @@ OUT = pathlib.Path(__file__).parent
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 THEMES = {
-    "dark":  dict(bg="#12161d", line="#2b323d", ink="#f2efe9", mute="#a3abb7", accent="#ff7a4d", cell="#2a323e", edge="#4a5462"),
-    "light": dict(bg="#faf8f5", line="#ddd7ce", ink="#1b1d21", mute="#5b616b", accent="#c8431a", cell="#e2dcd2", edge="#b9b1a5"),
+    "dark":  dict(bg="#12161d", line="#2b323d", ink="#f2efe9", mute="#a3abb7", accent="#b140c6", small="#cf74e0", cell="#2a323e", edge="#4a5462"),
+    "light": dict(bg="#faf8f5", line="#ddd7ce", ink="#1b1d21", mute="#5b616b", accent="#b140c6", small="#a236b6", cell="#e2dcd2", edge="#b9b1a5"),
 }
 HERO = {
     "en": ("Software Engineer", ["Browser engine, multiplayer games,", "Telegram platforms, web and mobile products."]),
@@ -93,7 +93,7 @@ def card(key, lang, t):
 <text x="22" y="42" font-size="21" font-weight="700" fill="{t["ink"]}">{escape(title)}</text>
 <text x="22" y="72" font-size="15" fill="{t["mute"]}">{escape(a)}</text>
 <text x="22" y="93" font-size="15" fill="{t["mute"]}">{escape(b)}</text>
-<text x="22" y="126" font-size="15" font-weight="600" fill="{t["accent"]}">{escape(fact)}</text>
+<text x="22" y="126" font-size="15" font-weight="600" fill="{t["small"]}">{escape(fact)}</text>
 <text x="22" y="153" font-size="12.5" style="font-family:{MONO}" fill="{t["mute"]}">{escape(stack)}</text></svg>'''
 
 def mental_wide(lang, t):
@@ -118,7 +118,7 @@ def mental_wide(lang, t):
 <text x="22" y="46" font-size="26" font-weight="700" fill="{t["ink"]}">{title}</text>
 <text x="22" y="76" font-size="16" fill="{t["mute"]}">{escape(a)}</text>
 <text x="22" y="98" font-size="16" fill="{t["mute"]}">{escape(b)}</text>
-<text x="22" y="128" font-size="16" font-weight="600" fill="{t["accent"]}">{escape(fact)}</text>
+<text x="22" y="128" font-size="16" font-weight="600" fill="{t["small"]}">{escape(fact)}</text>
 <text x="22" y="154" font-size="12.5" style="font-family:{MONO}" fill="{t["mute"]}">{escape(stack)}</text>{"".join(sheet)}</svg>'''
 
 def main():
