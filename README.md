@@ -1,48 +1,41 @@
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-small-en-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-small-en-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg"><img src="assets/hero-en-light.svg" width="840" alt="digmen, Software Engineer"></picture></p>
 
-<p align="center"><a href="https://t.me/johny_z">Telegram</a> · <a href="mailto:digmen68@gmail.com">Email</a> · <a href="https://www.upwork.com/freelancers/~01306c9da7c2af44c1">Upwork</a> · <a href="https://t.me/DigmenDevLogs">Dev log</a> · <a href="README.ru.md">Русский</a></p>
+<p align="center"><a href="https://t.me/johny_z">Telegram</a> · <a href="mailto:digmen68@gmail.com">Email</a> · <a href="https://t.me/DigmenDevLogs">Dev log</a> · <a href="README.ru.md">Русский</a></p>
 
-Hi, I'm Johny, a software engineer from Kyrgyzstan with 4+ years of commercial experience. I take products from the first commit to a running server: backend, frontend, mobile and infrastructure. My strongest side is backend on Node.js and NestJS, and lately I've been going deeper into systems work in Rust.
+Hi, I'm Johny, from Kyrgyzstan. I've been writing software for money for 4+ years. Mostly backend, in Node.js and NestJS, but I also do the frontend, the mobile app and the server if that's what the project needs.
 
-## Selected work
+These days it's mostly Mental, an exam prep platform I'm building with another developer. The rest goes into a browser engine in Rust. It's research: plenty of sites still break in it.
 
 <p align="center">
-<a href="https://github.com/digmen/rust-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/browser-en-dark.svg"><img src="assets/browser-en-light.svg" width="412" alt="rust-browser"></picture></a>
-<a href="https://github.com/digmen/vpn-stanok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vpn-en-dark.svg"><img src="assets/vpn-en-light.svg" width="412" alt="VPNForge"></picture></a>
-<a href="https://github.com/digmen/watch-party"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/party-en-dark.svg"><img src="assets/party-en-light.svg" width="412" alt="Watch Party"></picture></a>
-<a href="https://www.crazygames.com/game/meeland-io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meeland-en-dark.svg"><img src="assets/meeland-en-light.svg" width="412" alt="Meeland.io"></picture></a>
-<a href="https://teztam.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/teztam-en-dark.svg"><img src="assets/teztam-en-light.svg" width="412" alt="TezTam"></picture></a>
-<a href="https://github.com/digmen/pngify-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pngify-en-dark.svg"><img src="assets/pngify-en-light.svg" width="412" alt="Pngify"></picture></a>
+<a href="https://mental.kg"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mental-en-dark.svg"><source media="(max-width: 600px)" srcset="assets/mental-en-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mental-wide-en-dark.svg"><img src="assets/mental-wide-en-light.svg" width="840" alt="Mental"></picture></a>
+<a href="https://github.com/digmen/rust-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/browser-en-dark.svg"><img src="assets/browser-en-light.svg" width="417" alt="rust-browser"></picture></a>
+<a href="https://github.com/digmen/vpn-stanok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vpn-en-dark.svg"><img src="assets/vpn-en-light.svg" width="417" alt="VPNForge"></picture></a>
+<a href="https://github.com/digmen/watch-party"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/party-en-dark.svg"><img src="assets/party-en-light.svg" width="417" alt="Watch Party"></picture></a>
+<a href="https://www.crazygames.com/game/meeland-io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meeland-en-dark.svg"><img src="assets/meeland-en-light.svg" width="417" alt="Meeland.io"></picture></a>
+<a href="https://teztam.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/teztam-en-dark.svg"><img src="assets/teztam-en-light.svg" width="417" alt="TezTam"></picture></a>
+<a href="https://github.com/digmen/pngify-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pngify-en-dark.svg"><img src="assets/pngify-en-light.svg" width="417" alt="Pngify"></picture></a>
 </p>
 
-**Also shipped**
+Smaller things that are out there:
 
-- [MineFun.io](https://poki.com/en/g/minefun-io): multiplayer browser game on Poki, worked on both server and client
-- [Paper Glide](https://www.roblox.com/games/74598742899396/Paper-Glide): Roblox game about throwing a paper plane as far as you can
-- [Tab Vault](https://chromewebstore.google.com/detail/tab-vault/mnianldkcdejcfndhdeocdpojagijbhe) and [QA Autofill](https://chromewebstore.google.com/detail/kdimadojgknhnhflokfiokjnbpcelaai): extensions on the Chrome Web Store
-- [Video Cutter](https://github.com/digmen/video-cutter): Telegram bot that cuts videos up to 2 GB without re-encoding
+- [Paper Glide](https://www.roblox.com/games/74598742899396/Paper-Glide), a Roblox game where you throw a paper plane as far as you can
+- [MineFun.io](https://poki.com/en/g/minefun-io) on Poki, I worked on the server and the client
+- [Tab Vault](https://chromewebstore.google.com/detail/tab-vault/mnianldkcdejcfndhdeocdpojagijbhe) and [QA Autofill](https://chromewebstore.google.com/detail/kdimadojgknhnhflokfiokjnbpcelaai), two Chrome extensions
+- [Video Cutter](https://github.com/digmen/video-cutter), a Telegram bot that cuts videos up to 2 GB without re-encoding
 
-## Commercial results
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-en-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-small-en-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg"><img src="assets/activity-en-light.svg" width="840" alt="Activity graph"></picture></p>
 
-- **Online learning SaaS.** Moved a legacy monolith to NestJS domain modules. Removed double charges in recurring payments with Redis locks. Replaced polling with WebSockets and cut background API requests about 15×.
-- **Multiplayer games.** Built real-time rooms for 16 players and raised the frame rate from about 40 to a steady 60 FPS.
-- **CRM for a distributed business.** Integrated it with 1C accounting, so about 300 documents a month are generated without manual entry. Added role-based access and an audit log.
-- **Teams.** Led teams of 4–5 people: task breakdown, API contracts, code review.
+### Client work
 
-That code belongs to clients and stays private. Everything open is on this page.
+The code is private, so just what I did:
 
-## Stack
+- split an old monolith of an online school into NestJS modules, fixed double charges in recurring payments, and cut background requests about 15× by moving from polling to WebSockets
+- got a multiplayer game from around 40 to a steady 60 FPS, with 16 players in a room
+- connected a company's CRM to 1C, which now produces about 300 documents a month nobody has to type in
+- led teams of 4–5 people
 
-| | |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Rust, Python, SQL |
-| **Backend** | Node.js, NestJS, Express, tRPC, WebSockets, Colyseus |
-| **Frontend** | React, Next.js, Vue, Nuxt, Redux, Tailwind CSS, Vite |
-| **Mobile and games** | React Native, Expo, PlayCanvas, PixiJS, Godot, Roblox |
-| **Data** | PostgreSQL, Redis, SQLite, Drizzle |
-| **Infrastructure** | Linux, Docker, Nginx, GitHub Actions |
-| **AI tooling** | Claude Code every day, MCP servers, multi-agent workflows, Claude API |
+### What I use
 
-## Get in touch
+TypeScript, Node.js, NestJS, PostgreSQL and Redis most of the time. React, Next.js, Vue and React Native for interfaces. Python with FastAPI on Mental, Rust for the engine. PlayCanvas, Colyseus and Roblox for games. Docker, Nginx and plain Linux servers.
 
-Open to remote work and interesting projects. The fastest way to reach me is [Telegram](https://t.me/johny_z), or write to [digmen68@gmail.com](mailto:digmen68@gmail.com).
+Want to work together or just ask something? [Telegram](https://t.me/johny_z) is the fastest, [email](mailto:digmen68@gmail.com) works too.

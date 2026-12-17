@@ -6,8 +6,8 @@ OUT = pathlib.Path(__file__).parent
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 THEMES = {
-    "dark":  dict(bg="#12161d", line="#2b323d", ink="#f2efe9", mute="#a3abb7", accent="#ff7a4d", cell="#2a323e"),
-    "light": dict(bg="#faf8f5", line="#ddd7ce", ink="#1b1d21", mute="#5b616b", accent="#c8431a", cell="#e2dcd2"),
+    "dark":  dict(bg="#12161d", line="#2b323d", ink="#f2efe9", mute="#a3abb7", accent="#ff7a4d", cell="#2a323e", edge="#4a5462"),
+    "light": dict(bg="#faf8f5", line="#ddd7ce", ink="#1b1d21", mute="#5b616b", accent="#c8431a", cell="#e2dcd2", edge="#b9b1a5"),
 }
 HERO = {
     "en": ("Software Engineer", ["Browser engine, multiplayer games,", "Telegram platforms, web and mobile products."]),
@@ -19,6 +19,9 @@ HERO_SMALL = {
 }
 # key: (title, {lang: (two description lines, fact)}, stack)
 CARDS = {
+    "mental": ("Mental", {
+        "en": ("Online prep for ORT, the university entrance", "exam in Kyrgyzstan: practice, mocks, a plan.", "Live at mental.kg"),
+        "ru": ("Онлайн-подготовка к ОРТ в Кыргызстане:", "практика, пробники и личный план.", "Работает на mental.kg")}, "Python · FastAPI · React · PostgreSQL"),
     "browser": ("rust-browser", {
         "en": ("A browser engine from scratch: no V8, no Blink.", "Runs JavaScript straight from compressed bytecode.", "40,000+ test262 checks pass"),
         "ru": ("Браузерный движок с нуля: без V8 и Blink.", "Исполняет JavaScript прямо из сжатого байткода.", "40 000+ проверок test262 пройдено")}, "Rust"),
@@ -93,9 +96,39 @@ def card(key, lang, t):
 <text x="22" y="126" font-size="15" font-weight="600" fill="{t["accent"]}">{escape(fact)}</text>
 <text x="22" y="153" font-size="12.5" style="font-family:{MONO}" fill="{t["mute"]}">{escape(stack)}</text></svg>'''
 
-for lang in HERO:
+def mental_wide(lang, t):
+    """Full-width card: an exam answer sheet that fills itself in."""
+    title, texts, stack = CARDS["mental"]
+    a, b, fact = texts[lang]
+    rnd, sheet, n = random.Random(5), [], 0
+    for col in range(3):
+        for row in range(5):
+            x0, y, pick = 492 + col * 112, 32 + row * 28, rnd.randrange(4)
+            for i in range(4):
+                x = x0 + i * 22
+                sheet.append(f'<circle cx="{x}" cy="{y}" r="7.5" fill="none" stroke="{t["edge"]}" stroke-width="1.5"/>')
+                if i == pick:
+                    sheet.append(f'<circle class="f" cx="{x}" cy="{y}" r="7.5" fill="{t["accent"]}" style="animation-delay:{n * .28:.2f}s"/>')
+            n += 1
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="{title}: {escape(a)} {escape(b)} {escape(fact)}">
+<style>text{{font-family:{SANS}}}.f{{transform-box:fill-box;transform-origin:center;animation:f 9s infinite backwards}}
+@keyframes f{{0%{{transform:scale(0)}}3%{{transform:scale(1.2)}}5%,52%{{transform:scale(1)}}56%,100%{{transform:scale(0)}}}}
+@media(prefers-reduced-motion:reduce){{.f{{animation:none}}}}</style>
+<rect x=".5" y=".5" width="839" height="175" rx="12" fill="{t["bg"]}" stroke="{t["line"]}"/>
+<text x="22" y="46" font-size="26" font-weight="700" fill="{t["ink"]}">{title}</text>
+<text x="22" y="76" font-size="16" fill="{t["mute"]}">{escape(a)}</text>
+<text x="22" y="98" font-size="16" fill="{t["mute"]}">{escape(b)}</text>
+<text x="22" y="128" font-size="16" font-weight="600" fill="{t["accent"]}">{escape(fact)}</text>
+<text x="22" y="154" font-size="12.5" style="font-family:{MONO}" fill="{t["mute"]}">{escape(stack)}</text>{"".join(sheet)}</svg>'''
+
+def main():
+  for lang in HERO:
     for name, t in THEMES.items():
         (OUT / f"hero-{lang}-{name}.svg").write_text(hero(lang, t), encoding="utf-8")
         (OUT / f"hero-small-{lang}-{name}.svg").write_text(hero_small(lang, t), encoding="utf-8")
+        (OUT / f"mental-wide-{lang}-{name}.svg").write_text(mental_wide(lang, t), encoding="utf-8")
         for key in CARDS:
             (OUT / f"{key}-{lang}-{name}.svg").write_text(card(key, lang, t), encoding="utf-8")
+
+if __name__ == "__main__":
+    main()

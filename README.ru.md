@@ -1,48 +1,41 @@
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-small-ru-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-small-ru-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg"><img src="assets/hero-ru-light.svg" width="840" alt="digmen, Software Engineer"></picture></p>
 
-<p align="center"><a href="https://t.me/johny_z">Telegram</a> · <a href="mailto:digmen68@gmail.com">Почта</a> · <a href="https://www.upwork.com/freelancers/~01306c9da7c2af44c1">Upwork</a> · <a href="https://t.me/DigmenDevLogs">Дев-лог</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="https://t.me/johny_z">Telegram</a> · <a href="mailto:digmen68@gmail.com">Почта</a> · <a href="https://t.me/DigmenDevLogs">Дев-лог</a> · <a href="README.md">English</a></p>
 
-Привет, я Жони, software engineer из Кыргызстана, более 4 лет коммерческого опыта. Веду продукт от первого коммита до работающего сервера: бэкенд, фронтенд, мобильное приложение, инфраструктура. Сильнее всего в бэкенде на Node.js и NestJS, а в последнее время ухожу глубже в системную разработку на Rust.
+Привет, я Жони, из Кыргызстана. Пишу софт за деньги больше 4 лет. В основном бэкенд на Node.js и NestJS, но если проекту надо, делаю и фронт, и мобилку, и сервер.
 
-## Избранные работы
+Сейчас больше всего занят Mental, это платформа для подготовки к ОРТ, делаем её вдвоём с ещё одним разработчиком. Остальное время уходит на браузерный движок на Rust. Это исследование: многие сайты в нём пока ломаются.
 
 <p align="center">
-<a href="https://github.com/digmen/rust-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/browser-ru-dark.svg"><img src="assets/browser-ru-light.svg" width="412" alt="rust-browser"></picture></a>
-<a href="https://github.com/digmen/vpn-stanok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vpn-ru-dark.svg"><img src="assets/vpn-ru-light.svg" width="412" alt="VPNForge"></picture></a>
-<a href="https://github.com/digmen/watch-party"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/party-ru-dark.svg"><img src="assets/party-ru-light.svg" width="412" alt="Watch Party"></picture></a>
-<a href="https://www.crazygames.com/game/meeland-io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meeland-ru-dark.svg"><img src="assets/meeland-ru-light.svg" width="412" alt="Meeland.io"></picture></a>
-<a href="https://teztam.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/teztam-ru-dark.svg"><img src="assets/teztam-ru-light.svg" width="412" alt="TezTam"></picture></a>
-<a href="https://github.com/digmen/pngify-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pngify-ru-dark.svg"><img src="assets/pngify-ru-light.svg" width="412" alt="Pngify"></picture></a>
+<a href="https://mental.kg"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mental-ru-dark.svg"><source media="(max-width: 600px)" srcset="assets/mental-ru-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mental-wide-ru-dark.svg"><img src="assets/mental-wide-ru-light.svg" width="840" alt="Mental"></picture></a>
+<a href="https://github.com/digmen/rust-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/browser-ru-dark.svg"><img src="assets/browser-ru-light.svg" width="417" alt="rust-browser"></picture></a>
+<a href="https://github.com/digmen/vpn-stanok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vpn-ru-dark.svg"><img src="assets/vpn-ru-light.svg" width="417" alt="VPNForge"></picture></a>
+<a href="https://github.com/digmen/watch-party"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/party-ru-dark.svg"><img src="assets/party-ru-light.svg" width="417" alt="Watch Party"></picture></a>
+<a href="https://www.crazygames.com/game/meeland-io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meeland-ru-dark.svg"><img src="assets/meeland-ru-light.svg" width="417" alt="Meeland.io"></picture></a>
+<a href="https://teztam.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/teztam-ru-dark.svg"><img src="assets/teztam-ru-light.svg" width="417" alt="TezTam"></picture></a>
+<a href="https://github.com/digmen/pngify-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pngify-ru-dark.svg"><img src="assets/pngify-ru-light.svg" width="417" alt="Pngify"></picture></a>
 </p>
 
-**Ещё выпущено**
+Ещё по мелочи:
 
-- [MineFun.io](https://poki.com/ru/g/minefun-io): мультиплеерная браузерная игра на Poki, работал и над сервером, и над клиентом
-- [Paper Glide](https://www.roblox.com/games/74598742899396/Paper-Glide): игра в Roblox, где нужно запустить бумажный самолётик как можно дальше
-- [Tab Vault](https://chromewebstore.google.com/detail/tab-vault/mnianldkcdejcfndhdeocdpojagijbhe) и [QA Autofill](https://chromewebstore.google.com/detail/kdimadojgknhnhflokfiokjnbpcelaai): расширения в Chrome Web Store
-- [Video Cutter](https://github.com/digmen/video-cutter): Telegram-бот, режет видео до 2 ГБ без перекодирования
+- [Paper Glide](https://www.roblox.com/games/74598742899396/Paper-Glide), игра в Roblox: кидаешь бумажный самолётик как можно дальше
+- [MineFun.io](https://poki.com/ru/g/minefun-io) на Poki, работал и над сервером, и над клиентом
+- [Tab Vault](https://chromewebstore.google.com/detail/tab-vault/mnianldkcdejcfndhdeocdpojagijbhe) и [QA Autofill](https://chromewebstore.google.com/detail/kdimadojgknhnhflokfiokjnbpcelaai), два расширения для Chrome
+- [Video Cutter](https://github.com/digmen/video-cutter), Telegram-бот, режет видео до 2 ГБ без перекодирования
 
-## Коммерческие результаты
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-ru-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-small-ru-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-ru-dark.svg"><img src="assets/activity-ru-light.svg" width="840" alt="График активности"></picture></p>
 
-- **SaaS для онлайн-обучения.** Перенёс легаси-монолит на доменные модули NestJS. Убрал двойные списания в рекуррентных платежах блокировками на Redis. Заменил поллинг на WebSockets, фоновых запросов к API стало примерно в 15 раз меньше.
-- **Мультиплеерные игры.** Сделал реалтайм-комнаты на 16 игроков и поднял частоту кадров с 40 до стабильных 60 FPS.
-- **CRM для компании с филиалами.** Связал её с 1С: около 300 документов в месяц формируются без ручного ввода. Добавил роли доступа и журнал изменений.
-- **Команды.** Вёл команды из 4–5 человек: декомпозиция, API-контракты, код-ревью.
+### Работа на заказ
 
-Этот код принадлежит заказчикам и закрыт. Всё открытое есть на этой странице.
+Код закрыт, поэтому просто что сделал:
 
-## Стек
+- разобрал старый монолит онлайн-школы на модули NestJS, убрал двойные списания в подписках и примерно в 15 раз сократил фоновые запросы, заменив поллинг на WebSockets
+- поднял мультиплеерную игру с 40 до стабильных 60 FPS при 16 игроках в комнате
+- связал CRM компании с 1С: около 300 документов в месяц теперь никто не набирает руками
+- вёл команды по 4–5 человек
 
-| | |
-|---|---|
-| **Языки** | TypeScript, JavaScript, Rust, Python, SQL |
-| **Бэкенд** | Node.js, NestJS, Express, tRPC, WebSockets, Colyseus |
-| **Фронтенд** | React, Next.js, Vue, Nuxt, Redux, Tailwind CSS, Vite |
-| **Мобильное и игры** | React Native, Expo, PlayCanvas, PixiJS, Godot, Roblox |
-| **Данные** | PostgreSQL, Redis, SQLite, Drizzle |
-| **Инфраструктура** | Linux, Docker, Nginx, GitHub Actions |
-| **ИИ-инструменты** | Claude Code каждый день, MCP-серверы, мультиагентные процессы, Claude API |
+### На чём пишу
 
-## Связаться
+Чаще всего TypeScript, Node.js, NestJS, PostgreSQL и Redis. Интерфейсы на React, Next.js, Vue и React Native. Mental на Python и FastAPI, движок на Rust. Игры на PlayCanvas, Colyseus и в Roblox. Docker, Nginx и обычные Linux-серверы.
 
-Открыт к удалённой работе и интересным проектам. Быстрее всего отвечаю в [Telegram](https://t.me/johny_z), можно и на почту: [digmen68@gmail.com](mailto:digmen68@gmail.com).
+Есть проект или вопрос? Быстрее всего в [Telegram](https://t.me/johny_z), можно и на [почту](mailto:digmen68@gmail.com).
