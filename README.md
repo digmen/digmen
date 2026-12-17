@@ -44,18 +44,16 @@ TypeScript, Node.js, NestJS, PostgreSQL and Redis most of the time. React, Next.
 You play X, the bot plays O. Click an empty cell and press Create on the page that opens. The board updates in about half a minute, then refresh.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 6"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 8"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 9"></picture>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%201&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 1"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%202&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 2"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%203&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 3"></picture></a><br>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%204&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 4"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%205&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 5"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%206&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 6"></picture></a><br>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%207&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 7"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%208&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 8"></picture></a>
+<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%209&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 9"></picture></a>
 </p>
-
-<p align="center"><b>The bot wins this one.</b> <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%20new&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest.">Start a new game</a></p>
 
 <p align="center">Visitors 0 · Bot 1 · Draws 0 · last move by <a href="https://github.com/digmen">digmen</a></p>
 <!-- /game -->
