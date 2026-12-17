@@ -1,0 +1,28 @@
+name: tic-tac-toe
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: tic-tac-toe
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'ttt:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 game/play.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.ru.md game/state.json
+          git diff --cached --quiet || (git commit -m "Tic-tac-toe move" && (git push || (git pull --rebase && git push)))
+      - run: python3 game/play.py reply

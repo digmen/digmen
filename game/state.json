@@ -1,0 +1,9 @@
+{
+ "board": "         ",
+ "score": {
+  "x": 0,
+  "o": 0,
+  "draw": 0
+ },
+ "last": null
+}
