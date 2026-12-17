@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 176" width="412" height="176" role="img" aria-label="rust-browser: A browser engine from scratch: no V8, no Blink. Runs JavaScript straight from compressed bytecode. 40,000+ test262 checks pass">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="411" height="175" rx="12" fill="#12161d" stroke="#2b323d"/>
+<text x="22" y="42" font-size="21" font-weight="700" fill="#f2efe9">rust-browser</text>
+<text x="22" y="72" font-size="15" fill="#a3abb7">A browser engine from scratch: no V8, no Blink.</text>
+<text x="22" y="93" font-size="15" fill="#a3abb7">Runs JavaScript straight from compressed bytecode.</text>
+<text x="22" y="126" font-size="15" font-weight="600" fill="#ff7a4d">40,000+ test262 checks pass</text>
+<text x="22" y="153" font-size="12.5" style="font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" fill="#a3abb7">Rust</text></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 176" width="412" height="176" role="img" aria-label="TezTam: Real-estate marketplace for Kyrgyzstan. I work on the mobile app and the backend. Live at teztam.com">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="411" height="175" rx="12" fill="#12161d" stroke="#2b323d"/>
+<text x="22" y="42" font-size="21" font-weight="700" fill="#f2efe9">TezTam</text>
+<text x="22" y="72" font-size="15" fill="#a3abb7">Real-estate marketplace for Kyrgyzstan.</text>
+<text x="22" y="93" font-size="15" fill="#a3abb7">I work on the mobile app and the backend.</text>
+<text x="22" y="126" font-size="15" font-weight="600" fill="#ff7a4d">Live at teztam.com</text>
+<text x="22" y="153" font-size="12.5" style="font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" fill="#a3abb7">React Native · NestJS · PostgreSQL</text></svg>

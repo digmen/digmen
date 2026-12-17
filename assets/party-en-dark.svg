@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 176" width="412" height="176" role="img" aria-label="Watch Party: Watch a video in sync with friends: rooms, chat, guest access, its own streaming pipeline. Live at watch.kerry.zone">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="411" height="175" rx="12" fill="#12161d" stroke="#2b323d"/>
+<text x="22" y="42" font-size="21" font-weight="700" fill="#f2efe9">Watch Party</text>
+<text x="22" y="72" font-size="15" fill="#a3abb7">Watch a video in sync with friends: rooms,</text>
+<text x="22" y="93" font-size="15" fill="#a3abb7">chat, guest access, its own streaming pipeline.</text>
+<text x="22" y="126" font-size="15" font-weight="600" fill="#ff7a4d">Live at watch.kerry.zone</text>
+<text x="22" y="153" font-size="12.5" style="font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" fill="#a3abb7">NestJS · Vue · Redis · FFmpeg</text></svg>
