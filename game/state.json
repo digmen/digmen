@@ -1,8 +1,8 @@
 {
- "board": "o x x o  ",
+ "board": "oxxox o  ",
  "score": {
   "x": 0,
-  "o": 0,
+  "o": 1,
   "draw": 0
  },
  "last": "digmen"

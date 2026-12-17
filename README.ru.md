@@ -44,18 +44,20 @@
 Ты за крестики, бот за нолики. Нажми на пустую клетку и отправь задачу, которая откроется. Поле обновится примерно за полминуты, потом обнови страницу.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-dark.svg"><img src="game/o-light.svg" width="96" alt="O"></picture>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%202&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 2"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture><br>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%204&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 4"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%206&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 6"></picture></a><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-dark.svg"><img src="game/o-light.svg" width="96" alt="O"></picture>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%208&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 8"></picture></a>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%209&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 9"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 6"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-win-dark.svg"><img src="game/o-win-light.svg" width="96" alt="O"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 8"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="клетка 9"></picture>
 </p>
 
-<p align="center">Гости 0 · Бот 0 · Ничьи 0 · последний ход: <a href="https://github.com/digmen">digmen</a></p>
+<p align="center"><b>В этот раз выиграл бот.</b> <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%20new&amp;body=%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D1%8C%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82.">Начать новую игру</a></p>
+
+<p align="center">Гости 0 · Бот 1 · Ничьи 0 · последний ход: <a href="https://github.com/digmen">digmen</a></p>
 <!-- /game -->
 
 Есть проект или вопрос? Быстрее всего в [Telegram](https://t.me/johny_z), можно и на [почту](mailto:digmen68@gmail.com).
