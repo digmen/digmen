@@ -1,9 +1,9 @@
 {
- "board": "         ",
+ "board": "o   x    ",
  "score": {
   "x": 0,
   "o": 0,
   "draw": 0
  },
- "last": null
+ "last": "digmen"
 }
