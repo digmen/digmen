@@ -46,11 +46,11 @@ You play X, the bot plays O. Click an empty cell and press Create on the page th
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="game/o-dark.svg"><img src="game/o-light.svg" width="96" alt="O"></picture>
 <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%202&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 2"></picture></a>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%203&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 3"></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture><br>
 <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%204&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 4"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="game/x-dark.svg"><img src="game/x-light.svg" width="96" alt="X"></picture>
 <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%206&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 6"></picture></a><br>
-<a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%207&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 7"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="game/o-dark.svg"><img src="game/o-light.svg" width="96" alt="O"></picture>
 <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%208&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 8"></picture></a>
 <a href="https://github.com/digmen/digmen/issues/new?title=ttt%3A%209&amp;body=Just%20press%20Create%2C%20the%20bot%20will%20do%20the%20rest."><picture><source media="(prefers-color-scheme: dark)" srcset="game/empty-dark.svg"><img src="game/empty-light.svg" width="96" alt="cell 9"></picture></a>
 </p>
